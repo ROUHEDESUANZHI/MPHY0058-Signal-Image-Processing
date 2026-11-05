@@ -17,7 +17,7 @@ This project is developed for a medical technology start-up focusing on improvin
 ## Team Members & GitHub Usernames
 * **MINGLIANG ZHOU**: [zhoumingliang0580@outlook.com] - Repository Management, Plot Formatting & Report Structure
 * **YAOJING TAN**: [rouhedesuanzhi@gmail.com] - Video Analysis (Problem 2) & Repository Integration
-* **MINGYING TENG**: [mengyingteng87@outlook.com] - Optical Sensor Analysis (Problem 1) & Validation
+* **MENGYING TENG**: [mengyingteng87@outlook.com] - Optical Sensor Analysis (Problem 1) & Validation
 * **TINACY XIONG**: [Tinacy2025@outlook.com] - Code Documentation, Introduction & English Proofreading
 
 ## Repository Structure
